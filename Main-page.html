@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>    تاکسی اینترنتی تپسی - اپلیکیشن درخواست خودرو و پیک | TAPSI</title>
+    <link rel="shortcut icon" href="assets/download.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/flowbite@1.4.1/dist/flowbite.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+
+</head>
+<body>
+    <!-- --------------------NAVBAR responsive---------------------------------------- -->
+    <nav class="font-[Vazirmatn] sticky top-0 left-0 w-full bg-white z-40">
+        <div class="max-w-8/10 mx-auto px-4 sm:px-6 md:px-4">
+
+            <div class="flex justify-between h-14 text-right">
+
+                <!-- BURGER MENU -->
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center md:hidden">
+                        <button id="menu-btn" type="button"
+                            class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white"
+                            aria-expanded="false">
+                        
+                            <!-- Burger Icon -->
+                            <svg id="icon-burger" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16"/>
+                            </svg>
+                            <!-- Close Icon -->
+                            <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- NAVBAR & LINKS & LOGO -->
+                <div class="flex justify-between w-full">
+                    <!-- NAVBAR & LINKS -->
+                    <div class="flex items-center">
+                        <a href="downloadTapsi.html" class="bg-linear-to-r from-orange-400 to-orange-600 text-white lg:w-32  lg:py-2 lg:justify-center rounded-full lg:text-sm lg:font-normal lg:flex max-lg:hidden font-bold hover:bg-gray-100">
+                                دانلود تپسی
+                        </a>
+                        
+                        <div class="hidden md:ml-10 md:flex md:space-x-4">
+                            <a href="https://tapsi.ir/drivers/dl" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-normal">
+                                اپلیکیشن رانندگان
+                            </a>
+                            <a href="https://tapsi.ir/contact" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-normal">
+                                پشتبیانی
+                            </a>
+                            <a href="https://blog.tapsi.ir/" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-normal">
+                                وبلاگ
+                            </a>
+                            <a href="Motor.html" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-normal">
+                                ثبت‌نام راننده موتور
+                            </a>
+                            <a href="driver-car.html" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-normal">
+                                ثبت‌نام راننده خودرو
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- LOGO -->
+                    <div class="md:ml-4 md:flex max-md:py-4 md:items-center md:space-x-4">
+                        <a href="Main-page.html" class="flex-shrink-0 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="102" height="22" viewBox="0 0 102 22">
+                                <g fill-rule="evenodd">
+                                    <path fill="#000" d="M102 5.946h-3.222v4.28H91.8v-4.28h-3.221v4.28h-5.637a1.878 1.878 0 0 1-1.879-1.872V5.946h-3.221v2.408a1.878 1.878 0 0 1-1.879 1.873 1.878 1.878 0 0 1-1.879-1.873V5.946h-3.221v2.408a1.878 1.878 0 0 1-1.879 1.873h-1.879V5.946h-3.22v4.28h-17.18v3.212h3.758v.535c0 2.656-2.167 4.816-4.831 4.816-2.664 0-4.832-2.16-4.832-4.816v-3.746H37.58v3.746c0 4.426 3.613 8.027 8.053 8.027 4.44 0 8.052-3.6 8.052-8.027v-.535H68.985a5.09 5.09 0 0 0 3.489-1.381 5.09 5.09 0 0 0 3.49 1.38 5.09 5.09 0 0 0 3.489-1.38 5.089 5.089 0 0 0 3.489 1.38H102V5.947z"></path>
+                                    <path fill="#000" d="M84.702 19.297h3.854V22h3.304v-5.946h-7.158zM102 0h-6.561v2.973H102z"></path>
+                                    <path fill="#FF5B35" d="M26.842 11.297H10.737V5.946h16.105zM26.842 22H0v-5.351h26.842z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+        <!-- banner -->
+        <a class="CookieConsent relativetop-20 overflow-hidden left-0 w-full z-20 flex items-baseline justify-center flex-wrap bg-transparent text-white hover:cursor-pointer text-sm px-0 py-0 mx-0 my-0">
+            <img src="assets/تاکسی اینترنتی تپسی - اپلیکیشن درخواست خودرو و پیک _ TAPSI - Google Chrome 6_9_2025 11_45_24 AM.png" class="flex-1 object-cover h-[75px] flex-shrink-0 w-full sm:w-full">
+        </a>
+
+    
+        <!-- Mobile menu, show/hide based on menu state -->
+        <div class="md:hidden transition-all duration-300  w-full text-right hidden z-50 bg-white absolute top-[58px] left-0" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#" class="text-gray-700 hover:text-orange-500 block px-3 py-2 rounded-md text-base font-medium">
+                                        ثبت‌نام راننده خودرو
+
+                </a>
+                <a href="#" class="text-gray-700 hover:text-orange-500 block px-3 py-2 rounded-md text-base font-medium">
+                                        ثبت‌نام راننده موتور
+
+                </a>
+                <a href="#" class="text-gray-700 hover:text-orange-500 block px-3 py-2 rounded-md text-base font-medium">
+                                        وبلاگ
+                </a>
+                <a href="#" class="text-gray-700 hover:text-orange-500 block px-3 py-2 rounded-md text-base font-medium">
+                                        پشتبیانی
+
+                </a>
+                <a href="#" class="text-gray-700 hover:text-orange-500 block px-3 py-2 rounded-md text-base font-medium">
+                                        اپلیکیشن رانندگان
+
+                </a>
+                
+                <a href="#" class="bg-linear-to-r from-orange-400 to-orange-600 text-white lg:w-32  lg:py-2 lg:justify-center rounded-full lg:text-sm lg:font-normal lg:flex max-lg:hidden font-bold hover:bg-gray-100">
+                        دانلود تپسی
+                </a>
+                
+            </div>
+        </div>
+    </nav>
+    <!-- ---------------------End of the navbar---------------------------------------------------------- -->
+
+
+    <!-- ---------------------Start of the first section---------------------------------------------------------- -->
+    <div class="bg-white relative overflow-hidden h-screen font-[Vazirmatn] text-right">
+            <div class="bg-gray-50 relative z-20 overflow-hidden h-full">
+                <div class="container mx-auto h-full flex flex-col lg:flex-row items-center justify-center max-w-8/10 ml-[10%]">
+
+                    <!-- Image -->
+                    <div class="sm:w-full lg:w-1/2 relative order-2 lg:order-1">
+                        <img src="assets/hero.webp" class="max-w-4xl m-auto h-auto w-full rounded-4xl"/>
+                    </div>
+
+                    <!-- text and buttons till md  -->
+                    <div class="sm:w-2/3 lg:w-1/2 w-full flex flex-col z-20 text-right order-1 lg:order-2 mr-12">
+                        <!-- text -->
+                        <h1 class="text-5xl mb-3 max-lg:text-3xl max-md:mb-10 max-lg:text-center max-lg:leading-12 font-medium flex flex-col text-black justify-center leading-17 sm:justify-start">
+                                ,با سوپر اپلیکیشن تپسی<br>
+                                زندگی به فرمان توست                 
+                        </h1>
+                        <!-- buttons -->
+                        <div class="flex md:flex-row sm:items-center sm:justify-end mt-8 max-md:hidden mb-5">
+                            <a href="#" class="text-right uppercase py-5 px-7 rounded-full border-2 border-black  text-black text-lg mr-4 hover:border-orange-500 hover:text-orange-500">
+                                نسخه وب اپلیکیشن(WPA)
+                            </a>
+                            <a href="#" class="uppercase py-5 px-7 rounded-full bg-black border-2 border-black-500 text-white hover:bg-orange-500 hover:text-white text-md">
+                                دانلود اپلیکیشن مسافر
+                            </a>
+                        </div>
+                    </div>
+                    <!-- buttons till max-md (just it didn't fix that when in sm the buttons will be w-full)-->
+                    <div class="flex sm:justify-center mt-8 max-md:items-center max-md:flex-col order-3 md:hidden">
+                        <a href="#" class="text-right uppercase py-4 px-6 rounded-4xl border-2 border-black  text-black text-md mr-4  hover:border-orange-500 hover:text-orange-500">
+                            نسخه وب اپلیکیشن(WPA)
+                        </a>
+                        <a href="#" class="uppercase py-4 px-6 rounded-4xl bg-black border-2 border-black-500 text-white hover:bg-orange-500 hover:text-white text-md">
+                            دانلود اپلیکیشن مسافر
+                        </a>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+    <!-- -----------------------Swiper Section ------------------------------------------------------------>
+    <div class="w-[80%] ml-[10%] mx-auto mt-30 font-[Vazirmatn]">
+        <!-- Tab Icons -->
+        <h2 class="text-right text-4xl font-bold mb-10"> 
+            سرویس‌های تپسی
+        </h2>
+        <div class="flex flex-wrap flex-row-reverse justify-between mr-[10%] gap-4 mb-8">
+            <img src="assets/cc-classic.webp" alt="Tab 1" class="tab-icon w-30 h-30 cursor-pointer rounded-lg " onclick="switchTab(0)">
+            <img src="assets/cc-wait-and-share.webp" alt="Tab 2" class="tab-icon w-30 h-30 cursor-pointer rounded-lg " onclick="switchTab(1)">
+            <img src="assets/cc-delivery.webp" alt="Tab 3" class="tab-icon w-30 h-30 cursor-pointer rounded-lg " onclick="switchTab(2)">
+            <img src="assets/cc-tel.webp" alt="Tab 4" class="tab-icon w-30 h-30 cursor-pointer rounded-lg " onclick="switchTab(3)">
+            <img src="assets/cc-plus.webp" alt="Tab 5" class="tab-icon w-30 h-30 cursor-pointer rounded-lg " onclick="switchTab(4)">
+            <img src="assets/cc-intercity.webp" alt="Tab 6" class="tab-icon w-30 h-30 cursor-pointer rounded-lg " onclick="switchTab(5)">
+        </div>
+
+        <!-- Descriptions -->
+        <div id="tabContents" class="w-full mt-20">
+            <!-- Tab 0 -->
+            <div class="tab-description block" id="tab-0">
+                <div class="flex flex-col md:flex-row gap-6 p-6 rounded-xl">
+                    <img src="assets/illus-classic.webp" alt="Desc 1" class="w-[50%] max-md:w-full object-cover rounded-lg">
+                    <div class="text-right">
+                        <h2 class="text-3xl max-md:text-xl font-medium">تپسی کلاسیک
+</h2>
+                        <p class="text-gray-700 mt-2 text-xl max-md:text-sm font-light">با سرویس تپسی کلاسیک، سریع، آسان و به‌صرفه به مقصد برسید. دراین سرویس می‌توانید به دو یا چند مقصد سفر کنید.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 1 -->
+            <div class="tab-description hidden" id="tab-1">
+            <div class="flex flex-col md:flex-row gap-6 p-6 rounded-xl">
+                <img src="assets/illus-wait-and-share.webp" alt="Desc 2" class="w-[50%] object-cover rounded-lg">
+                <div class="text-right">
+                    <h2 class="text-3xl max-md:text-xl font-medium">باهمسفر
+</h2>
+                    <p class="text-gray-700 mt-2">در سرویس باهمسفر تپسی، با یک مسافر دیگر هم مسیر می شوید. هزینه سفر شما با این سرویس ٪۳۵ به صرفه‌تر از سفر کلاسیک است.
+
+</p>
+                </div>
+            </div>
+            </div>
+
+            
+            <div class="tab-description hidden" id="tab-2">
+            <div class="flex flex-col md:flex-row gap-6 p-6 rounded-xl">
+                <img src="assets/illus-delivery.webp" alt="Desc 3" class="w-[50%] object-cover rounded-lg">
+                <div class="text-right">
+                    <h2 class="text-3xl max-md:text-xl font-medium">ارسال بسته
+</h2>
+                    <p class="text-gray-700 mt-2">شما می‌توانید با استفاده از سرویس ارسال بسته تپسی مرسولات خود را با موتوپیک(بسته کوچک) یا اتوپیک (بسته بزرگ) ارسال کنید.
+
+</p>
+                </div>
+            </div>
+            </div>
+
+            <div class="tab-description hidden" id="tab-3">
+            <div class="flex flex-col md:flex-row gap-6 p-6 rounded-xl">
+                <img src="assets/illus-tel.webp" alt="Desc 4" class="w-[50%] object-cover rounded-lg">
+                <div class="text-right">
+                    <h2 class="text-3xl max-md:text-xl font-medium">تپسی تلفنی
+</h2>
+                    <p class="text-gray-700 mt-2">سرویس تپسی تلفنی یا ۱۶۳۰، این امکان را به شما می‌دهد که بدون نیاز به اینترنت و اپلیکیشن، درخواست خودرو بدهید.کافیست با شماره ۱۶۳۰ تماس بگیرید.
+
+</p>
+                </div>
+            </div>
+            </div>
+
+            <div class="tab-description hidden" id="tab-4">
+            <div class="flex flex-col md:flex-row gap-6 p-6 rounded-xl">
+                <img src="assets/illus-plus.webp" alt="Desc 5" class="w-[50%] object-cover rounded-lg">
+                <div class="text-right">
+                    <h2 class="text-3xl max-md:text-xl font-medium">تپسی پلاس
+</h2>
+                    <p class="text-gray-700 mt-2">سرویس تپسی پلاس با ماشین‌های مدل بالاتر و کارکرد کمتر ارائه می‌شود. در این سرویس امکان تعیین چند مقصد و توقف در مسیر وجود دارد.
+
+</p>
+                </div>
+            </div>
+            </div>
+
+            <div class="tab-description hidden" id="tab-5">
+            <div class="flex flex-col md:flex-row gap-6 p-6 rounded-xl">
+                <img src="assets/illus-intercity.webp" alt="Desc 6" class="w-[50%] object-cover rounded-lg">
+                <div class="text-right">
+                    <h2 class="text-3xl max-md:text-xl font-medium">بین شهری
+</h2>
+                    <p class="text-gray-700 mt-2">با تاکسی اینترنتی بین شهری تپسی می‌توانید با قیمت مناسب و امنیت بالا به شهرهای دور و نزدیک سفر کنید.
+
+</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- -----------------------Second Section------------------- -->
+    <div class="bg-white relative overflow-hidden h-full mt-18 font-[Vazirmatn] text-right max-w-8/10 ml-[10%]">
+            <div class="relative z-20 overflow-hidden h-full">
+                <div class="container mx-auto h-full flex flex-col lg:flex-row items-start justify-between">
+
+                    <!-- text and buttons till md  -->
+                    <div class="sm:w-9/10 lg:w-1/2 max-lg:ml-[10%] max-sm:ml-0 w-full flex flex-col z-20 text-right lg:mr-40 max-lg:order-2 max-lg:mt-10">
+                        <!-- text -->
+                        <h1 class="text-3xl mb-3 max-lg:text-3xl max-md:text-end max-md:text-xl max-lg:leading-12 font-medium flex flex-col text-black justify-center sm:justify-start">
+                            در کمتر از ۱۰ دقیقه ثبت‌نام کنید
+                        </h1>
+                        <ul class="justify-items-end list-outside list-left text-right text-lg max-md:text-sm leading-8">
+                            <div class="flex ">
+                                <li class="text-gray-800">کسب درآمد بالا تا ۶۵ میلیون تومان</li>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-2 mt-[1vh] ml-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path></svg>
+                            </div>
+                            <div class="flex ">
+                                <li class="text-gray-800">    ۵ مرتبه تسویه آنی در روز</li>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-2 mt-[1vh] ml-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path></svg>
+                            </div>
+                            <div class="flex ">
+                                <li class="text-gray-800">تخفیف لوازم مصرفی خودرو از تپسی گاراژ</li> 
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-2 mt-[1vh] ml-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path></svg>
+                            </div>
+                            <div class="flex ">
+                                <li class="text-gray-800">استفاده از امکانات باشگاه سفیران تپسی</li>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-2 mt-[1vh] ml-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path></svg>
+                            </div>
+                        <!-- buttons -->
+                        
+                        <div class="flex max-lg:flex-col lg:flex-row sm:items-center sm:justify-center mt-8">
+                            
+                            <a href="#" class="uppercase max-lg:order-1 order-2 ml-12 py-4 px-6 rounded-4xl bg-black border-2 border-black-500 text-white hover:bg-gray-800 hover:text-white text-base max-md:text-sm max-md:font-semibold">
+                                ثبت‌نام راننده خودرو
+
+                            </a>
+                            <a href="#" class="uppercase py-4 px-6 flex rounded-4xl text-black text-base mr-4 max-lg:order-2 order-1 hover:bg-opacity-90 max-lg:mr-[-10%] max-lg:mb-3 max-md:text-sm max-md:font-semibold">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M11.8284 12.0005L14.6569 14.8289L13.2426 16.2431L9 12.0005L13.2426 7.75781L14.6569 9.17203L11.8284 12.0005Z"></path></svg>
+
+                                دانلود برنامه رانندگان
+
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Image -->
+                    <div class="sm:w-full lg:w-1/2 relative">
+                        <img src="assets/section-driver.webp" class="max-w-3xl m-auto h-auto w-full rounded-4xl"/>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <!-- -----------------------End of section 2------------------- -->
+
+
+    <!-- -----------------------Start of section3 ------------------- -->
+    <div class="bg-white relative overflow-hidden h-full top-18 font-[Vazirmatn] text-right max-w-8/10 ml-[10%]">
+            <div class="relative z-20 overflow-hidden h-full">
+                <div class="container mx-auto my-24 h-full flex flex-col lg:flex-row items-start justify-between">
+
+                    <!-- Image -->
+                    <div class="sm:w-full lg:w-1/2 relative">
+                        <img src="assets/section-corporate.webp" class="max-w-3xl m-auto h-auto w-full rounded-4xl"/>
+                    </div>
+
+
+
+                    <!-- text and buttons till md  -->
+                    <div class="sm:w-9/10 lg:w-1/2 max-lg:ml-[10%] max-sm:ml-0 w-full flex flex-col z-20 text-right lg:ml-40 nt-5max-lg:order-2 max-lg:mt-10">
+                        <!-- text -->
+                        <h1 class="text-3xl mb-3 max-lg:text-3xl max-md:text-end max-md:text-xl max-lg:leading-12 font-medium flex flex-col text-black justify-center sm:justify-start">
+                            خدمات ویژه کسب و کارها
+                        </h1>
+                        <ul class="justify-items-end list-outside list-left text-right text-lg max-md:text-sm max-md:leading-8">
+                            <div class="flex">
+                                <p class="text-gray-800">
+                            شما می‌توانید از امکانات ویژه تپسی برای کسب وکارها مانند درخواست نامحدود خودرو و پیک به صورت همزمان و ایجاد کد تخفیف سازمانی استفاده کنید.
+                                    </p>
+                            </div>
+                            
+                        <!-- buttons -->
+                        
+                        <div class="flex max-lg:flex-col lg:flex-row sm:items-center sm:justify-center mt-8">
+                            
+                            <a href="#" class="uppercase max-lg:order-1 order-2 ml-12 py-4 px-6 rounded-4xl bg-black border-2 border-black-500 text-white hover:bg-gray-800 hover:text-white text-base max-md:text-sm max-md:font-semibold">
+                                    پنل سازمانی تپسی
+
+
+                            </a>
+                            <a href="#" class="uppercase py-4 px-6 flex rounded-4xl text-black text-base mr-4 max-lg:order-2 order-1 hover:bg-opacity-90 max-lg:mr-[-10%] max-lg:mb-3 max-md:text-sm max-md:font-semibold">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M11.8284 12.0005L14.6569 14.8289L13.2426 16.2431L9 12.0005L13.2426 7.75781L14.6569 9.17203L11.8284 12.0005Z"></path></svg>
+                                    خرید کد تخفیف سازمانی
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <!-- -----------------------End of the section 3---------------------------------- -->
+
+
+    <!-- ------------------------Start of the section install now the Tapsi------------ -->
+    <div class="bg-orange-50 relative overflow-hidden h-auto my-36 font-[Vazirmatn] text-right max-w-8/10 rounded-3xl ml-[10%]">
+            <div class="relative z-20 overflow-hidden h-auto">
+                <div class="container mx-auto h-full flex flex-col lg:flex-row items-start justify-between">
+
+                    <!-- Image -->
+                    <div class="sm:w-full lg:w-1/2 relative">
+                        <img src="assets/section-install.webp" class="max-w-3xl m-auto h-full w-full"/>
+                    </div>
+
+
+
+                    <!-- text and buttons till md  -->
+                    <div class="w-full flex flex-col z-20 text-right lg:w-1/2 sm:w-9/10 max-sm:ml-0 max-lg:order-2 mt-18 max-sm:mt-0 max-lg:p-4 mr-12 max-lg:ml-[10%]">
+                        <!-- text -->
+                        <h1 class="text-3xl mb-3 max-lg:text-3xl max-md:text-end max-lg:leading-12 font-medium flex flex-col text-black justify-center sm:justify-start">
+                                !همین حالا تپسی رو نصب کن
+                        </h1>
+                        <ul class="justify-items-end list-outside list-left text-right text-lg max-md:text-base">
+                            <div class="flex">
+                                <p class="text-gray-700">
+                                            با نصب سوپر اپلیکیشن تپسی می‌توانید علاوه بر درخواست خودرو، از سرویس‌های ارسال بسته، سفارش غذا، خرید، سوپرمارکت و داروخانه نیز استفاده کنید  
+                                    </p>
+                            </div>
+                            
+                        <!-- buttons -->
+                        
+                        <div class="flex max-lg:flex-col lg:flex-row sm:items-center sm:justify-center mt-8 max-sm:mt-4  ">
+                            <a href="#" class="uppercase py-4 px-8 ml-6 flex rounded-4xl text-white bg-orange-500 text-lg font-bold max-lg:order-1 order-2 hover:bg-opacity-900 max-lg:mb-3 max-md:text-sm">
+                                                                اپلیکیشن تپسی
+                            </a>
+                            <a href="#" class="uppercase max-lg:order-2 order-1 py-4 px-8 rounded-4xl bg-white border-black-500 text-black hover:bg-gray-300 hover:text-black text-lg font-bold max-md:text-sm">
+                                                                    اپلیکیشن رانندگان
+                            </a>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+
+
+    <!-- ---------------------------cards ending ------------------------------------------------------>
+    <div class="max-w-8/10 ml-[10%] mx-auto mb-30 text-right font-[Vazirmatn]">
+        <p class="text-right font-bold text-2xl md:text-3xl lg:text-4xl mb-24 max-lg:mb-5 mr-5 max-md:text-xl">تازه ترین های وبلاگ تپسی</p>
+
+        <div class="grid grid-cols-1 mt-8 lg:grid-cols-3 md:grid-cols-2 gap-10">
+
+    <!-- first div -->
+            <div class="overflow-hidden hover:shadow-lg">
+                <a href="https://blog.tapsi.ir/engine-oil-depletion/"></a>
+                <div class="relative max-w-9/10 ml-[5%] pt-7">
+                    <a href="https://blog.tapsi.ir/engine-oil-depletion/">
+                        <img class="w-full rounded-2xl 2xl:h-60 xl:h-50 lg:h-40 overflow-hidden"
+                            src="assets/oil.jpg"
+                            alt="Sunset in the mountains">
+                        <div class="hover:bg-transparent hover:shadow-lg transition duration-300 absolute bottom-0 top-0 right-0 left-0 bg-gray-900 opacity-25 rounded-2xl mt-7"> 
+                        </div>
+                    </a>
+                </div>
+
+                <div class="px-6 py-4 hover:cursor-pointer">
+                    <a href="https://blog.tapsi.ir/engine-oil-depletion/"
+                        class="font-semibold inline-block text-xl text-gray-900 hover:text-orange-600 transition duration-500 ease-in-out hover:cursor-pointer">
+                        دلیل کم شدن روغن موتور</a>
+                    <p class="text-gray-400 text-lg leading-7 line-clamp-4">
+                        روغن موتور، حکم خون در رگ‌های پیشرانه خودروی شما را دارد. مایعی که سلامت و کارایی قلب تپنده اتومبیل به آن وابسته است. اما زمانی‌که سطح این مایع حیاتی کاهش پیدا می‌کند، زنگ خطری جدی برای موتور به صدا درمی‌آید.                
+                    </p>
+                </div>
+            </div>
+
+    <!-- secodn div -->
+            <div class="overflow-hidden  hover:shadow-lg">
+                <a href="#"></a>
+                <div class="relative max-w-9/10 ml-[5%] pt-7">
+                    <a href="#">
+                        <img class="w-full rounded-2xl 2xl:h-60 xl:h-50 lg:h-40 overflow-hidden"
+                            src="assets/ChatGPT-Image-Jun-8-2025-01_45_02-PM-1.png"
+                            alt="Sunset in the mountains">
+                        <div class="hover:bg-transparent transition duration-300 absolute bottom-0 top-0 right-0 left-0 bg-gray-900 opacity-25 rounded-2xl mt-7">
+                        </div>
+                    </a>
+                </div>
+                <div class="px-6 py-4  hover:cursor-pointer">
+                    <a href="#" class="font-semibold inline-block text-xl text-gray-900 hover:text-orange-600 transition duration-500 ease-in-out hover:cursor-pointer">
+                        وسایلی که در تابستان نباید در خودرو جاگذاشت
+                    </a>
+                    <p class="text-gray-400 text-lg leading-7 line-clamp-4">
+
+                        تابستان با همه جذابیت‌هایش، چالش همیشگی کابین داغ خودرو را نیز برای رانندگان به‌همراه دارد. ماشین پارک‌شده زیر آفتاب سوزان خیلی سریع به یک کوره کوچک تبدیل می‌شود. این گرمای شدید علاوه‌بر این‌که برای سرنشینان خطرناک است، می‌تواند به بسیاری از وسایلی که روزانه همراه‌مان هستند نیز آسیب جدی و گاهی جبران‌ناپذیر وارد کند؛ به‌همین‌دلیل، …                
+                    </p>
+                </div>
+            </div>
+
+
+    <!-- Third div -->
+            <div class="overflow-hidden hover:shadow-lg hover:cursor-pointer">
+                <a href="#"></a>
+                <div class="relative max-w-9/10 ml-[5%] pt-7">
+                    <a href="#">
+                        <img class="w-full rounded-2xl 2xl:h-60 xl:h-50 lg:h-40 overflow-hidden"
+                            src="assets/موتور-سیکلت-اسکوتری.jpg"
+                            alt="Sunset in the mountains">
+                        <div class="hover:bg-transparent transition duration-300 absolute bottom-0 top-0 right-0 left-0 bg-gray-900 opacity-25 rounded-2xl mt-7">
+                        </div>
+                    </a>
+                </div>
+                <div class="px-6 py-4">
+                    <a href="#" class="font-semibold inline-block text-xl text-gray-900 hover:text-orange-600 transition duration-500 ease-in-out hover:cursor-pointer">
+                        بهترین موتور سیکلت‌های اسکوتری سال ۱۴۰۴
+                    </a>
+                    <p class="text-gray-400 text-lg leading-7 line-clamp-4">
+
+                        اسم اسکوتر که می‌آید خیلی‌ها فکرشان سمت موتورسیکلت ضعیف و بی‌حالی می‌رود که سرعتش از پیاده‌روی هم کمتر است. در واقعیت اما موتورهای اسکوتری با طراحی جذاب، مصرف سوخت پایین و استفاده آسان برای تردد شهری و حتی پیک موتوری انتخابی عالی هست    
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ---------------------------End of the card----------------------------------------------------- -->
+
+
+
+    <!-- ----------------------------FOOTER-------------------------------- -->
+    <footer class="bottom-0 px-6 md:px-16 py-12 bg-black font-[Vazirmatn] text-white text-right">
+
+    
+
+    <div class="flex flex-col-reverse md:flex-row-reverse flex-wrap gap-8 justify-between items-start">
+
+        <div class="flex flex-col w-[15%] max-md:w-full max-md:order-6 max-md:self-end">
+            <a href="" class="flex justify-end mb-7">
+                <img src="assets/tapsi-logo-white.svg" alt="" class="h-[3vh] ">
+            </a>
+            <h3 class="text-xs mb-2">اپلیکیشن درخواست خودرو و پیک</h3>
+            <p class="max-lg:hidden text-gray-300 text-xs leading-7">تمام حقوق مادی و معنوی این وبسایت متعلق به تپسی است. </p>
+        </div>
+
+
+        
+
+        <div class="flex flex-col w-full md:w-[10%] max-md:order-5">
+            <h6 class="font-extrabold mb-4 text-lg">تپسی</h6>
+            <div class="leading-7 flex flex-col text-sm font-light">
+                <a class="hover:cursor-pointer hover:text-orange-600">وبلاگ تپسی</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">فرصت شغلی</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">تماس با ما</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">لوگو و هویت سازمانی</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">استخدام بازاریاب</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">امور سهام</a>
+            </div>
+        
+        </div>
+
+        
+
+        <div class="flex flex-col w-full md:w-[10%] max-md:order-4">
+            <h6 class="font-extrabold mb-4 text-lg">مسافران</h6>
+            <div class="leading-7 flex flex-col text-sm font-light">
+                <a class="hover:cursor-pointer hover:text-orange-600">دانلود اپ مسافر</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">نسخه وب تپسی</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">پرسش‌های متداول مسافران</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">شرایط و قوانین مسافران</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">باشگاه مشتریان</a>
+            </div>
+        </div>
+
+
+        <div class="flex flex-col w-full md:w-[10%] max-md:order-3">
+            <h6 class="font-extrabold mb-4 text-lg">رانندگان</h6>
+            <div class="leading-7 flex flex-col text-sm font-light">
+                <a class="hover:cursor-pointer hover:text-orange-600">دانلود اپ سفیر</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">ثبت نام راننده تاکسی اینترنتی</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">پرسش‌های متداول سفیران</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">شرایط و قوانین سفیران</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">تپسی گاراژ</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">ثبت نام راننده موتور</a>
+            </div>
+        </div>
+
+        
+
+        <div class="flex flex-col w-full md:w-[10%] max-md:order-2">
+            <h6 class="font-extrabold mb-4 text-lg">کسب و کارها</h6>
+            <div class="leading-7 flex flex-col text-sm font-light">
+                <a class="hover:cursor-pointer hover:text-orange-600">پنل سازمانی تپسی</a>
+                <a class="hover:cursor-pointer hover:text-orange-600">خرید کد اعتبار و تخفیف</a>
+            </div>
+        </div>
+
+
+
+        <!-- Enamad -->
+        <div class="flex gap-2 h-[22vh] justify-end max-md:order-1 max-md:self-center max-md:justify-between">
+            <div class="bg-white flex items-center justify-center rounded-lg w-[25%] hover:cursor-pointer">
+                <img src="assets/logoe1.png" alt="">
+            </div>
+            <div class="bg-white flex items-center justify-center rounded-lg w-[25%] hover:cursor-pointer">
+                <img src="assets/logo-samandehi.png" alt="">
+            </div>
+            <div class="bg-white flex items-center justify-center rounded-lg w-[25%] hover:cursor-pointer">
+                <img src="assets/etehadiye.png" alt="">
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="w-full px-16 py-8 text-sm">
+        <h3 class="">تپسی در شبکه‌های اجتماعی </h3>
+        <!-- Icons -->
+        <div class="flex flex-row justify-end max-md:justify-between items-center right-0 gap-2 mt-1">
+
+            <!-- Telegram -->
+            <a href="">
+                <!-- <i class="ri-telegram-2-fill"></i> -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M2.14753 11.8099C7.3949 9.52374 10.894 8.01654 12.6447 7.28833C17.6435 5.20916 18.6822 4.84799 19.3592 4.83606C19.5081 4.83344 19.8411 4.87034 20.0567 5.04534C20.2388 5.1931 20.2889 5.39271 20.3129 5.5328C20.3369 5.6729 20.3667 5.99204 20.343 6.2414C20.0721 9.08763 18.9 15.9947 18.3037 19.1825C18.0514 20.5314 17.5546 20.9836 17.0736 21.0279C16.0283 21.1241 15.2345 20.3371 14.2221 19.6735C12.6379 18.635 11.7429 17.9885 10.2051 16.9751C8.42795 15.804 9.58001 15.1603 10.5928 14.1084C10.8579 13.8331 15.4635 9.64397 15.5526 9.26395C15.5637 9.21642 15.5741 9.03926 15.4688 8.94571C15.3636 8.85216 15.2083 8.88415 15.0962 8.9096C14.9373 8.94566 12.4064 10.6184 7.50365 13.928C6.78528 14.4212 6.13461 14.6616 5.55163 14.649C4.90893 14.6351 3.67265 14.2856 2.7536 13.9869C1.62635 13.6204 0.730432 13.4267 0.808447 12.8044C0.849081 12.4803 1.29544 12.1488 2.14753 11.8099Z"></path></svg>
+            </a>
+
+            
+            <!-- LinkedIn -->
+            <a href="">
+                <!-- <i class="ri-linkedin-fill"></i> -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M6.94048 4.99993C6.94011 5.81424 6.44608 6.54702 5.69134 6.85273C4.9366 7.15845 4.07187 6.97605 3.5049 6.39155C2.93793 5.80704 2.78195 4.93715 3.1105 4.19207C3.43906 3.44699 4.18654 2.9755 5.00048 2.99993C6.08155 3.03238 6.94097 3.91837 6.94048 4.99993ZM7.00048 8.47993H3.00048V20.9999H7.00048V8.47993ZM13.3205 8.47993H9.34048V20.9999H13.2805V14.4299C13.2805 10.7699 18.0505 10.4299 18.0505 14.4299V20.9999H22.0005V13.0699C22.0005 6.89993 14.9405 7.12993 13.2805 10.1599L13.3205 8.47993Z"></path></svg>
+            </a>
+
+            
+            <!-- Twitter -->
+            <a href="">
+                <!-- <i class="ri-twitter-x-line"></i> -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M22.2125 5.65605C21.4491 5.99375 20.6395 6.21555 19.8106 6.31411C20.6839 5.79132 21.3374 4.9689 21.6493 4.00005C20.8287 4.48761 19.9305 4.83077 18.9938 5.01461C18.2031 4.17106 17.098 3.69303 15.9418 3.69434C13.6326 3.69434 11.7597 5.56661 11.7597 7.87683C11.7597 8.20458 11.7973 8.52242 11.8676 8.82909C8.39047 8.65404 5.31007 6.99005 3.24678 4.45941C2.87529 5.09767 2.68005 5.82318 2.68104 6.56167C2.68104 8.01259 3.4196 9.29324 4.54149 10.043C3.87737 10.022 3.22788 9.84264 2.64718 9.51973C2.64654 9.5373 2.64654 9.55487 2.64654 9.57148C2.64654 11.5984 4.08819 13.2892 6.00199 13.6731C5.6428 13.7703 5.27232 13.8194 4.90022 13.8191C4.62997 13.8191 4.36771 13.7942 4.11279 13.7453C4.64531 15.4065 6.18886 16.6159 8.0196 16.6491C6.53813 17.8118 4.70869 18.4426 2.82543 18.4399C2.49212 18.4402 2.15909 18.4205 1.82812 18.3811C3.74004 19.6102 5.96552 20.2625 8.23842 20.2601C15.9316 20.2601 20.138 13.8875 20.138 8.36111C20.138 8.1803 20.1336 7.99886 20.1256 7.81997C20.9443 7.22845 21.651 6.49567 22.2125 5.65605Z"></path></svg>
+            </a>
+            
+            <!-- Instagram -->
+            <a href="">
+                <!-- <i class="ri-instagram-line"></i> -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M12.001 9C10.3436 9 9.00098 10.3431 9.00098 12C9.00098 13.6573 10.3441 15 12.001 15C13.6583 15 15.001 13.6569 15.001 12C15.001 10.3427 13.6579 9 12.001 9ZM12.001 7C14.7614 7 17.001 9.2371 17.001 12C17.001 14.7605 14.7639 17 12.001 17C9.24051 17 7.00098 14.7629 7.00098 12C7.00098 9.23953 9.23808 7 12.001 7ZM18.501 6.74915C18.501 7.43926 17.9402 7.99917 17.251 7.99917C16.5609 7.99917 16.001 7.4384 16.001 6.74915C16.001 6.0599 16.5617 5.5 17.251 5.5C17.9393 5.49913 18.501 6.0599 18.501 6.74915ZM12.001 4C9.5265 4 9.12318 4.00655 7.97227 4.0578C7.18815 4.09461 6.66253 4.20007 6.17416 4.38967C5.74016 4.55799 5.42709 4.75898 5.09352 5.09255C4.75867 5.4274 4.55804 5.73963 4.3904 6.17383C4.20036 6.66332 4.09493 7.18811 4.05878 7.97115C4.00703 9.0752 4.00098 9.46105 4.00098 12C4.00098 14.4745 4.00753 14.8778 4.05877 16.0286C4.0956 16.8124 4.2012 17.3388 4.39034 17.826C4.5591 18.2606 4.7605 18.5744 5.09246 18.9064C5.42863 19.2421 5.74179 19.4434 6.17187 19.6094C6.66619 19.8005 7.19148 19.9061 7.97212 19.9422C9.07618 19.9939 9.46203 20 12.001 20C14.4755 20 14.8788 19.9934 16.0296 19.9422C16.8117 19.9055 17.3385 19.7996 17.827 19.6106C18.2604 19.4423 18.5752 19.2402 18.9074 18.9085C19.2436 18.5718 19.4445 18.2594 19.6107 17.8283C19.8013 17.3358 19.9071 16.8098 19.9432 16.0289C19.9949 14.9248 20.001 14.5389 20.001 12C20.001 9.52552 19.9944 9.12221 19.9432 7.97137C19.9064 7.18906 19.8005 6.66149 19.6113 6.17318C19.4434 5.74038 19.2417 5.42635 18.9084 5.09255C18.573 4.75715 18.2616 4.55693 17.8271 4.38942C17.338 4.19954 16.8124 4.09396 16.0298 4.05781C14.9258 4.00605 14.5399 4 12.001 4ZM12.001 2C14.7176 2 15.0568 2.01 16.1235 2.06C17.1876 2.10917 17.9135 2.2775 18.551 2.525C19.2101 2.77917 19.7668 3.1225 20.3226 3.67833C20.8776 4.23417 21.221 4.7925 21.476 5.45C21.7226 6.08667 21.891 6.81333 21.941 7.8775C21.9885 8.94417 22.001 9.28333 22.001 12C22.001 14.7167 21.991 15.0558 21.941 16.1225C21.8918 17.1867 21.7226 17.9125 21.476 18.55C21.2218 19.2092 20.8776 19.7658 20.3226 20.3217C19.7668 20.8767 19.2076 21.22 18.551 21.475C17.9135 21.7217 17.1876 21.89 16.1235 21.94C15.0568 21.9875 14.7176 22 12.001 22C9.28431 22 8.94514 21.99 7.87848 21.94C6.81431 21.8908 6.08931 21.7217 5.45098 21.475C4.79264 21.2208 4.23514 20.8767 3.67931 20.3217C3.12348 19.7658 2.78098 19.2067 2.52598 18.55C2.27848 17.9125 2.11098 17.1867 2.06098 16.1225C2.01348 15.0558 2.00098 14.7167 2.00098 12C2.00098 9.28333 2.01098 8.94417 2.06098 7.8775C2.11014 6.8125 2.27848 6.0875 2.52598 5.45C2.78014 4.79167 3.12348 4.23417 3.67931 3.67833C4.23514 3.1225 4.79348 2.78 5.45098 2.525C6.08848 2.2775 6.81348 2.11 7.87848 2.06C8.94514 2.0125 9.28431 2 12.001 2Z"></path></svg>
+            </a>
+
+                        
+            <!-- FaceBook -->
+            <a href="">
+                <!-- <i class="ri-facebook-fill"></i> -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M14 13.5H16.5L17.5 9.5H14V7.5C14 6.47062 14 5.5 16 5.5H17.5V2.1401C17.1743 2.09685 15.943 2 14.6429 2C11.9284 2 10 3.65686 10 6.69971V9.5H7V13.5H10V22H14V13.5Z"></path></svg>
+            </a>
+        </div>
+    </div>
+
+
+    </footer>
+
+
+
+
+    <script src="https://unpkg.com/flowbite@1.4.1/dist/flowbite.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

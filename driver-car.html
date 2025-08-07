@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت نام راننده تپسی به‌صورت غیرحضوری و آنلاین | TAPSI</title>
+    <link rel="shortcut icon" href="assests3/ttt.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/flowbite@1.4.1/dist/flowbite.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+
+</head>
+<body>
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\Navbar /////////////////////////////////////////////// -->
+    <nav id="navbar" class="fixed w-full bg-white backdrop-blur-md shadow-sm transition-transform duration-300 transform-gpu z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+
+            <!-- Navigation Links -->
+                <button href="#" class="rounded-full lg:flex text-sm font-[Vazirmatn] px-3 py-2 transition-all duration-500 text-white font-semibold bg-blue-600" id="scrollButtonTopLeft">ثبت نام</button>
+            <a href="Main-page.html" class="text-2xl max-sm:w-25 font-bold text-gray-900 hover:text-blue-600 transition-colors">
+                <img src="assests3/tapsi-fa-logo.svg" alt="">
+            </a>
+        </div>
+    </nav>
+
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\Register Card///////////////////////////////////////// -->
+    <section class="lg:pt-12 lg:px-4 font-[Vazirmatn]">
+        <div class="h-full">
+            <!-- Container -->
+            <div class="w-full">
+                <div class="flex justify-center max-sm:px-0 md:px-0 py-20">
+                    <!-- Row -->
+                    <div class="w-full h-auto lg:w-[80%] flex flex-col lg:flex-row">
+                        <!-- Col -->
+                        <div class="w-full lg:w-[60%] h-full lg:bg-blue-100 bg-cover bg-center mb-0 lg:mb-6 rounded-l-2xl max-lg:rounded-t-xl">
+                            <img src="assests3/1-2670842892.webp" alt="" class="h-full w-full rounded-l-2xl">
+                        </div>
+                        <!-- Col -->
+                        <div class="w-full lg:w-[60%] bg-blue-100 p-7 rounded-2xl  max-sm:rounded-b-none lg:rounded-l-none max-lg:mt-[-10vh] max-lg:rounded-t-2xl">
+                            <form class="px-8 max-sm:px-0 mt-6 pb-8 mb-4 bg-blue-100 rounded">
+                                <div class="mb-4">
+                                    <label class="block mb-2 mt-40 text-3xl text-black dark:text-black text-right  max-lg:text-center max-lg:mt-0" for="email">
+                                        <h4 class="text-[28px] font-medium mb-2">ثبت نام راننده سواری</h4>
+                                        <h6 class="text-base font-normal mb-5">
+                                        به درآمد ماهانه 65 میلیون تومان برسید
+                                        </h6>
+                                    </label>
+                                    <input
+                                        class="w-full bg-white border-transparent rounded-lg text-right px-3 py-4 text-md leading-tight text-gray-700 dark:text-gray-700 border appearance-none"
+                                        id="email"
+                                        type="email"
+                                        placeholder="شماره تلفن همراه خود را وارد کنید"
+                                    />
+                                </div>
+                                <div class="mb-4">
+                                    <label class="block mb-2 text-sm font-bold text-black dark:text-black text-right" for="number">
+                                        
+                                    </label>
+                                    <input
+                                        class="w-full bg-white border-transparent rounded-lg text-right px-3 py-4 mb-3 text-md leading-tight text-gray-700 dark:text-gray-700 border appearance-none"
+                                        id="email"
+                                        type="email"
+                                        placeholder="کد ملی خود را وارد کنید"
+                                    />
+                                </div>
+                                <div class="mb-6 text-center">
+                                    <button id="scrollBtn"
+                                        class="w-full px-4 py-2 font-bold text-white bg-blue-600 rounded-full hover:bg-blue-700 dark:text-white  focus:outline-none focus:shadow-outline"
+                                        type="button"
+                                    >
+                                        ثبت نام
+                                    </button>
+                                </div>
+                                <div class="text-center mb-35 max-xl:mb-0">
+                                    <a class="inline-block text-base font-semibold text-blue-600 align-baseline hover:text-blue-700"
+                                        href="#">
+                                        برای ویرایش اطلاعات کلیک کنید
+                                    </a>
+                                </div>
+                                
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\swiper\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+    <p class="text-right text-2xl mb-5 lg:pr-10  font-semibold w-9/10 font-[Vazirmatn]">راننده تپسی شوید و پاداش های متنوع بگیرید</p>
+    <section class="flex flex-col items-center justify-center h-full font-[Vazirmatn] lg:mb-10 mx-5 md:max-w-[80%] md:ml-[10%]">
+        <div class="relative w-full mx-auto">
+            <!-- Carousel wrapper -->
+            <div class="overflow-hidden relative rounded-lg">
+                <div class="flex transition-transform duration-500 ease-in-out transform"
+                    id="carousel">
+                    <!-- Slide 1 -->
+                    <div class="min-w-full">
+                        <img
+                            src="assests3/10-729325626.webp"
+                            alt="Slide 1"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="min-w-full">
+                        <img
+                            src="assests3/6-906645575.webp"
+                            alt="Slide 2"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="min-w-full">
+                        <img
+                            src="assests3/3-4061448023.webp"
+                            alt="Slide 3"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+                </div>
+            </div>
+
+            <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\Navigation buttons\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+            <button
+                class="absolute top-1/2 left-0 transform -translate-y-1/2 p-2 ml-2 hover:cursor-pointer bg-gray-100 bg-opacity-50 rounded-full text-black hover:bg-opacity-75 focus:outline-none"
+                onclick="scrollCarousel(-1)"
+            >
+                <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M15 19l-7-7 7-7"
+                    ></path>
+                </svg>
+            </button>
+            <button
+                class="absolute top-1/2 right-0 transform -translate-y-1/2 p-2 mr-2 hover:cursor-pointer bg-gray-100 bg-opacity-50 rounded-full text-black hover:bg-opacity-75 focus:outline-none"
+                onclick="scrollCarousel(1)"
+            >
+                <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 5l7 7-7 7"
+                    ></path>
+                </svg>
+            </button>
+
+            <!-- Indicator cards -->
+            <div class="flex justify-center gap-2 mt-4">
+                <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer" onclick="goToSlide(0)"></span>
+                <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer" onclick="goToSlide(1)"></span>
+                <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer" onclick="goToSlide(2)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- -------------------------------------------End of the swiper---------------------------------------- -->
+    
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ Income part ////////////////////////////////////// -->
+    <section class="h-full mt-16 rounded-2xl md:bg-gray-100 max-md:w-full max-md:ml-0 md:m-8 md:p-8 w-[80%] md:ml-[10%] text-right font-[Vazirmatn]">
+        <div class="w-full md:flex md:flex-row-reverse pt-5">
+            <div class="md:w-[50%] pr-5 mb-8 md:bg-gray-100">
+                <p class="text-2xl font-semibold mb-6">مدارک لازم برای ثبت نام راننده</p>
+                <div class="w-[100%]">
+                    <div class="leading-12 font-medium list-inside">
+                        <div class="flex flex-row items-center justify-end">
+                            <h5 class="mr-5">گواهینامه</h5>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="rgba(29,124,240,1)"><path d="M9.9997 15.1709L19.1921 5.97852L20.6063 7.39273L9.9997 17.9993L3.63574 11.6354L5.04996 10.2212L9.9997 15.1709Z"></path></svg>
+                        </div>
+
+
+                        <div class="flex flex-row items-center justify-end">
+                            <h5 class="mr-5">کارت ماشین</h5>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="rgba(29,124,240,1)"><path d="M9.9997 15.1709L19.1921 5.97852L20.6063 7.39273L9.9997 17.9993L3.63574 11.6354L5.04996 10.2212L9.9997 15.1709Z"></path></svg>
+                        </div>
+
+
+                        <div class="flex flex-row items-center justify-end">
+                            <h5 class="mr-5">بیمه نامه خودرو</h5>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="rgba(29,124,240,1)"><path d="M9.9997 15.1709L19.1921 5.97852L20.6063 7.39273L9.9997 17.9993L3.63574 11.6354L5.04996 10.2212L9.9997 15.1709Z"></path></svg>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="md:w-[50%] font-[Vazirmatn] bg-gray-100 max-md:pb-5">
+                <h2 class="text-2xl font-semibold mb-6 mr-3 max-md:pt-14 max-md:w-[90%] max-md:ml-[5%]">محاسبه درآمد تپسی</h2>
+                <div class="mb-12 max-md:w-[90%] max-md:ml-[5%]">
+                    <p class="text-gray-700 mr-3">
+                    شهر محل سکونت خود و ساعت کاری روزانه خود را وارد کنید تا آنلاین درآمد خود را مشاهده کنید
+                    </p>
+                </div>
+
+                
+
+                <!-- نتیجه -->
+                <div class="bg-white rounded-2xl shadow-md p-5 max-md:w-[90%] max-md:ml-[5%] w-full flex justify-center text-center">
+                    <div class="my-8 w-[80%]">
+                    <p class="text-gray-700 text-lg font-medium mb-4">درآمد ماهیانه شما</p>
+                    <div class="flex gap-1 text-3xl font-semibold justify-center pb-6">
+                        <p><span id="priceOutput">0</span></p>
+                        <p class="text-sm mt-2 font-normal">تومان</p>
+                    </div>
+
+                    <!-- Dropdown -->
+                    <div class="mb-6">
+                
+                        <select id="citySelect" class="w-full p-3 rounded-lg bg-gray-200 text-right">
+                            <option value="tehran">تهران</option>
+                            <option value="karaj">کرج</option>
+                            <option value="mashhad">مشهد</option>
+                            <option value="esfahan">اصفهان</option>
+                            <option value="shiraz">شیراز</option>
+                            <option value="tabriz">تبریز</option>
+                            <option value="ahvaz">اهواز</option>
+                            <option value="qom">قم</option>
+                        </select>
+                    </div>
+
+                    <div class="flex justify-between px-2 pb-2 font-medium">
+                        <p id="workTime">--</p>
+                        <p>ساعت کاری روزانه</p>
+
+                    </div>
+
+                    <!-- اسلایدر -->
+                    <input
+                        type="range"
+                        id="myRange"
+                        min="1"
+                        max="3"
+                        step="1"
+                        value="2"
+                        class="w-full h-4 rounded-full appearance-none bg-gray-300 focus:outline-none"
+                    />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ----------------------------------------end of the income---------------------------------------- -->
+
+
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\the list under the swiperJS\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+    <section class=" md:w-[80%] md:ml-[10%] mx-5 text-right font-[Vazirmatn] lg:px-5">
+        <p class="pt-20 font-semibold text-2xl w-full"> شرایط ثبت نام راننده در تپسی چگونه است؟</p>
+        <div class=" py-10 w-full">
+            <div class="flex flex-row-reverse flex-wrap gap-y-6">
+                <div class="md:w-1/2 w-full flex flex-col items-end gap-y-6">
+                    <div class="flex text-base text-body-color pb-8 text-gray-700">
+                        <p class="mr-3">سه ماه از تاریخ صدور گواهینامه‌ شما گذشته باشد</p>
+                        <span
+                        class=" flex pt-1 h-[26px] w-[26px] items-center justify-center rounded-full bg-blue-100 text-blue-600 text-base">
+                        1
+                        </span>
+                    </div>
+                    <div class="flex flex-row justify-end items-center text-base text-body-color pb-8 text-gray-700">
+                        
+                        <p class="mr-3">خودرو سواری (به جز وانت، پیکان و پی‌کی) داشته باشید</p>
+                        <span
+                        class=" flex pt-1 h-[26px] w-[26px] items-center justify-center rounded-full bg-blue-100 text-blue-600 text-base">
+                        2
+                        </span>
+                    </div>
+                    <div class="flex flex-row justify-end items-center text-base text-body-color pb-8 text-gray-700">
+                        
+                        <p class="mr-3">بیمه شخص ثالث شما معتبر باشد</p>
+                        <span
+                        class=" flex pt-1 h-[26px] w-[26px] items-center justify-center rounded-full bg-blue-100 text-blue-600 text-base">
+                        3
+                        </span>
+                    </div>
+                </div>
+                <div class="md:w-1/2 w-full flex flex-col items-end">
+                    <div class="flex flex-row justify-end items-center pb-8 text-gray-700 text-base text-body-color">
+                        
+                        <p class="mr-3">در یکی از شهرهای تحت پوشش تپسی فعال باشید</p>
+                        <span
+                        class=" flex pt-1 h-[26px] w-[26px] items-center justify-center rounded-full bg-blue-100 text-blue-600 text-base">
+                        4
+                        </span>
+                    </div>
+                    <div class="flex flex-row justify-end items-center pb-8 text-gray-700 text-base text-body-color">
+                        
+                        <p class="mr-3">سوء پیشینه نداشته باشید</p>
+                        <span
+                        class="flex pt-1 h-[26px] w-[26px] items-center justify-center rounded-full bg-blue-100 text-blue-600 text-base">
+                        5
+                        </span>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        <p class="w-full text-base text-gray-500 pb-15">می‌توانید از طریق همین صفحه و به‌صورت آنلاین مشخصات خود را وارد کنید تا کارشناسان پشتیبانی با شما تماس بگیرند. همچنین امکان همکاری با ما از طریق مراجعه به بازاریابان میدانی در سطح شهر یا تماس با شماره تلفن ۱۶۳۰ به‌صورت غیرحضوری هم وجود دارد</p>
+    </section>
+    <!-- ------------------------------End of the list ----------------------------------------------------- -->
+
+
+
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\the picture under the list//////////////////////////////////////////// -->
+    <div class="md:w-[80%] md:ml-[10%] max-md:mx-5 h-full mx-auto my-10 bg-black rounded-xl overflow-hidden mb-[8vh] md:mb-[14vh]">
+        <a href="Motor.html">
+            <img id="responsiveImage" class=" w-full h-auto object-cover" src="assests3/14-1810972458.webp">
+        </a>
+    </div>
+    <!-- -----------------------------------End of the image section----------------------------------------------- -->
+
+
+
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\Benefits of registration//////////////////////////////////////////// -->
+    <section class="font-[Vazirmatn]">
+        <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\the benefits\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+        <p class="text-right sm:w-[80%] sm:ml-[10%] md:pr-10 pr-5 font-medium text-2xl">مزایای راننده تپسی شدن چیست؟</p>
+        <div class="flex flex-wrap justify-center gap-5 gap-y-5 md:mt-10 md:w-[80%] md:ml-[10%]">
+        <!-- card 1 -->
+            <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/5">
+                <div class="flex justify-center rounded-lg h-full p-8 flex-col">
+                    <div class="flex items-center mb-3">
+                        <div class="w-12 h-12 mx-auto flex items-center justify-center rounded-full dark:bg-gray-200 bg-gray-200 text-white">
+                                <img src="assests3/banknote-two-fill-(1)-272393116.png" alt="" class="w-8 h-auto">
+                        </div>
+                    </div>
+                    <h2 class="text-black text-base font-medium text-center mb-2"> درآمد بالای 55 میلیون تومان </h2>
+                    <div class="flex flex-col justify-center">
+                        <p class="leading-relaxed text-gray-600 dark:text-gray-600 text-center text-xs">
+                            با خودروی شخصی و زمان‌بندی دلخواهتان برای کار، بیش از 55 میلیون تومان درآمد ماهانه داشته باشید.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card 2 -->
+            <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/5">
+                <div class="flex justify-center rounded-lg h-full p-8 flex-col">
+                    <div class="flex items-center mb-3">
+                        <div class="w-12 h-12 mx-auto flex items-center justify-center rounded-full dark:bg-gray-200 bg-gray-200 text-white">
+                                <img src="assests3/thunder-(1)-1534756980.png" alt="" class="w-8 h-auto">
+                        </div>
+                    </div>
+                    <h2 class="text-black text-base font-medium text-center mb-2">تسویه اعتبار آنی</h2>
+                    <div class="flex flex-col justify-center">
+                        <p class="leading-relaxed text-gray-600 text-center text-xs">
+                            تا ۵ بار در روز و بدون محدودیت زمانی، درآمدتان را به حساب بانکی خود انتقال دهید.
+
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card 3 -->
+            <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/5">
+                <div class="flex justify-center rounded-lg h-full p-8 flex-col">
+                    <div class="flex items-center mb-3">
+                        <div class="w-12 h-12 mx-auto flex items-center justify-center rounded-full dark:bg-gray-200 bg-gray-200 text-white">
+                                <img src="assests3/diamond-arrow-turn-right-(1)-1368881505.png" alt="" class="w-8 h-auto">
+                        </div>
+                    </div>
+                    <h2 class="text-black  text-base font-medium text-center mb-2">  مسیریاب درون برنامه‌ای آسان</h2>
+                    <div class="flex flex-col justify-center">
+                        <p class="leading-relaxed text-gray-600 text-center text-xs">
+امکان مسیریابی راحت به سمت مبدا و مقصد مسافر بدون نیاز به خروج از نرم افزار سفیران                              </p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- card 4 -->
+            <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/5">
+                <div class="flex justify-center rounded-lg h-full p-8 flex-col">
+                    <div class="flex items-center mb-3">
+                        <div class="w-12 h-12 mx-auto flex items-center justify-center rounded-full dark:bg-gray-200 bg-gray-200 text-white">
+                                <img src="assests3/coupon-puched-fill-(1)-1368446475.png" alt="" class="w-8 h-auto">
+                        </div>
+                    </div>
+                    <h2 class="text-black  text-base font-medium text-center mb-2">تخفیف اقلام مصرفی</h2>
+                    <div class="flex flex-col justify-center">
+                        <p class="leading-relaxed text-gray-600  text-center text-xs">
+                            از تخفیف ویژه خرید لاستیک، روغن و سایر موارد مصرفی خودرو در تپسی‌گاراژ بهره‌مند شوید.
+                        </p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- card 5-->
+            <div class="w-full sm:w-1/2 md:w-1/3 lg:w-1/5">
+                <div class="flex justify-center rounded-lg h-full p-8 flex-col">
+                    <div class="flex items-center mb-3">
+                        <div class="w-12 h-12 mx-auto flex items-center justify-center rounded-full dark:bg-gray-200 bg-gray-200 text-white">
+                                <img src="assests3/flag-fill-(1)-1524524033.png" alt="" class="w-8 h-auto">
+                        </div>
+                    </div>
+                    <h2 class="text-black text-base font-semibold text-center mb-2">  پاداش‌ها</h2>
+                    <div class="flex flex-col justify-center">
+                        <p class="leading-relaxed text-gray-600 text-center text-xs">
+                            با شرکت در طرح‌های تشویقی متنوع و دریافت پاداش‌ها و جوایز، درآمدتان را افزایش دهید.
+                        </p>
+                        
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\End of the Benefits of registration//////////////////////////////////////////// -->
+
+
+
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\Back to Top /////////////////////////////////////// -->
+    <!-- <button id="scrollButton"
+            class="fixed bottom-4 right-3 bg-blue-500 text-white px-2 py-2 rounded-full shadow-md opacity-0 pointer-events-none transition-opacity duration-500">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M11.9999 10.8284L7.0502 15.7782L5.63599 14.364L11.9999 8L18.3639 14.364L16.9497 15.7782L11.9999 10.8284Z"></path></svg>
+    </button>
+
+    <script>
+        const scrollButton = document.getElementById("scrollButton");
+
+        window.addEventListener("scroll", () => {
+            const scrollY = window.scrollY;
+            const screenHeight = window.innerHeight;
+
+            if (scrollY > screenHeight) {
+            scrollButton.classList.remove("opacity-0", "pointer-events-none");
+            scrollButton.classList.add("opacity-100", "pointer-events-auto");
+            } else {
+            scrollButton.classList.add("opacity-0", "pointer-events-none");
+            scrollButton.classList.remove("opacity-100", "pointer-events-auto");
+            }
+        });
+
+        scrollButton.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script> -->
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\////////////////////////////////////////// -->
+
+
+
+
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\FAQ Section\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+    <section class=" font-[Vazirmatn]">
+        <div class=" h-full z-50">
+            <div class="md:w-[80%] md:ml-[10%] px-2 mx-auto py-12 justify-items-end">
+                <h3 class="mt-3 text-2xl font-bold md:text-3xl">
+                    سوالات متداول
+                </h3>
+                <div class="grid max-w- mx-auto mt-6 divide-y divide-gray-200 w-full">
+                    <details class="group py-4">
+                        <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+                            <span class="transition group-open:rotate-180">
+                                <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                    width="18" class="black">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </span>
+                            <span class="font-medium text-right">چگونه می توانم راننده تپسی شوم؟</span>
+                            
+                        </summary>
+                        <p class="mt-3 bg-gray-100 group-open:animate-fadeIn text-sm text-right leading-7 text-gray-800">
+                                برای پیوستن به ناوگان تپسی اول از همه لازم است که اطلاعات این صفحه را خوب بخوانید و در صورتی‌که واجد شرایط بودید، به‌صورت آنلاین، حضوری یا تلفنی به ناوگان تپسی بپیوندید.
+                            <br>
+                                برای ثبت‌نام غیرحضوری تنها لازم است که چند دقیقه زمان بگذارید و اطلاعات خود را وارد کنید تا کارشناسان پشتیبانی تپسی با شما تماس بگیرند یا با شماره تلفن 1630 تماس بگیرید.
+                            <br>
+                                    در غیراین‌صورت، اگر ترجیحتان ثبت نام حضوری است، می‌توانید به بازاریابان میدانی در سطح شهر مراجعه کنید.
+                        </p>
+                    </details>
+
+                    <details class="group py-4">
+                        <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+                            <span class="transition group-open:rotate-180">
+                                <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                    width="18" class="black">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </span>
+                            <span class="font-medium text-right">امتیاز رانندگان در تپسی چیست؟ +شرایط افزایش</span>
+                            
+                        </summary>
+                        <p class="mt-3 bg-gray-100 group-open:animate-fadeIn px-5 text-sm text-right leading-7 text-gray-800">
+                                <br>در پایان هر سفر، مسافرانی که به مقصد رسانده‌اید به شما در نرم‌افزار تپسی امتیاز خواهند داد. در چنین موقعیتی مسافر با توجه به تجربه سفری که همراه شما داشته، دلایل مثبت و منفی خود بابت امتیاز داده شده را ذکر خواهد کرد. امتیاز رانندگان از این رو اهمیت بالایی دارد که هر سفیر باید برای ادامه همکاری با تپسی، حداقل 8.5 امتیاز را کسب کرده باشد، در غیراین‌صورت، حساب کاربری او مسدود خواهد شد.
+                                <br>
+                                    با داشتن برخورد محترمانه و رفتار مناسب با مسافر، سلامت فنی خودرو، رعایت قوانین راهنمایی و رانندگی، داشتن ماشین تمیز، رانندگی ایمن، مسیریابی درست، برخورداری از تهویه، گرمایش و سرمایش مناسب، عدم‌دریافت هزینه اضافی و تطبیق مشخصات سفیر با مشخصات ثبت شده در تپسی، می‌توانید امتیاز بالایی از مسافران دریافت کنید.
+                        </p>
+                    </details>
+
+                    <details class="group py-4">
+                        <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+                            <span class="transition group-open:rotate-180">
+                                <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                    width="18" class="black">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </span>
+                            <span class="font-medium text-right">چگونه می‌توانم اطلاعات کاملی درباره تپسی داشته باشم؟</span>
+                            
+                        </summary>
+                        <p class="mt-3 bg-gray-100 text-sm text-right leading-7 text-gray-800 group-open:animate-fadeIn">
+                            در صورتی که مدارک شما کامل باشد، پس از بررسی مدارک و دریافت تاییدیه پلیس، حساب کاربری شما فعال خواهد شد و می توانید فعالیت خود را شروع کنید. اگر مدارک شما کامل نباشد، با شما تماس می گیریم تا مدارکتان را کامل کنید. همچنین در صورت عدم تائید صلاحیت سفیر توسط پلیس، امکان فعالیت در ناوگان تپسی وجود نخواهد داشت.برای آشنایی کامل با تپسی، می‌توانید به صفحه اینستاگرام رانندگان مراجعه کنید. همچنین می‌توانید با مراجعه به بخش آموزش در داخل نرم‌افزار، ویدیوهای آموزشی ببینید و اطلاعات کاملی کسب کنید. البته امکان ارسال سوال (تیکت) برای کارشناسان در قسمت پشتیبانی نرم‌افزار تپسی نیز وجود دارد.
+                        </p>
+                    </details>
+
+                    <details class="group py-4">
+                        <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+                            <span class="transition group-open:rotate-180">
+                                <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                    width="18" class="black">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </span>
+                            <span class="font-medium text-right">چند روز بعد از ثبت نام می توانم فعالیت خودم را شروع کنم؟</span>
+                            
+                        </summary>
+                        <p class="mt-3 bg-gray-100 group-open:animate-fadeIn text-sm text-right leading-7 text-gray-800">
+                            در صورتی که مدارک شما کامل باشد، پس از بررسی مدارک و دریافت تاییدیه پلیس، حساب کاربری شما فعال خواهد شد و می توانید فعالیت خود را شروع کنید. اگر مدارک شما کامل نباشد، با شما تماس می گیریم تا مدارکتان را کامل کنید. همچنین در صورت عدم تائید صلاحیت سفیر توسط پلیس، امکان فعالیت در ناوگان تپسی وجود نخواهد داشت.
+                        </p>
+                    </details>
+
+
+                    <details class="group py-4">
+                        <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+                            <span class="transition group-open:rotate-180">
+                                <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                    width="18" class="black">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </span>
+                            <span class="font-medium text-right">آیا برای ثبت نام راننده محدودیت سنی وجود دارد؟</span>
+                            
+                        </summary>
+                        <p class="mt-3 bg-gray-100 text-sm text-right leading-7 text-gray-800 group-open:animate-fadeIn">
+        افراد بالای 18 سال و دارای گواهینامه معتبر رانندگی می توانند به عنوان راننده تپسی ثبت نام کنند.                </p>
+                    </details>
+                    <details class="group py-4">
+                        <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+                            <span class="transition group-open:rotate-180">
+                                <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                    width="18" class="black">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </span>
+                            <span class="font-medium text-right">نحوه دریافت درآمد سفرها چگونه است؟ </span>
+                            
+                        </summary>
+                        <p class="mt-3 bg-gray-100  group-open:animate-fadeIn text-sm text-right leading-7 text-gray-800">
+        مسافران به انتخاب خودشان، هزینه سفر را به صورت نقدی یا آنلاین و از طریق اپلیکیشن تپسی پرداخت می کنند. در صورت پرداخت از طریق اپلیکیشن، هزینه سفر پس از کسر کمیسیون به اعتبار راننده در اپلیکیشن اضافه می شود 
+        <br>و در صورت دریافت نقدی، کمیسیون سفر از اعتبار راننده کسر می شود.       
+    راننده می تواند درخواست دریافت اعتبار را به دو صورت تسویه روزانه و تسویه لحظه ای ثبت کند. در بخش تنظیمات تسویه، امکان انتخاب نوع تسویه وجود دارد و مبلغ به شماره شبای وارد شده در اپلیکیشن واریز خواهد شد.</p>
+                    </details>
+                    <details class="group py-4">
+                        <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+                            <span class="transition group-open:rotate-180">
+                                <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                    width="18" class="black">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </span>
+                            <span class="font-medium text-right">نحوه پیگیری وضعیت ثبت نام راننده چگونه است؟</span>
+                            
+                        </summary>
+                        <p class="mt-3 bg-gray-100 group-open:animate-fadeIn text-sm text-right leading-7 text-gray-800">
+نحوه پیگیری بستگی به شکل ثبت نام راننده دارد:
+<br>
+در ثبت نام حضوری توسط بازاریابان سطح شهر، در صورت تکمیل بودن مدارک، ثبت نام، تکمیل شده محسوب می شود.
+<br>
+در ثبت نام غیر حضوری و آنلاین از طریق https://join.tapsi.ir/driver، وضعیت ثبت نام راننده به صورت "در حال بررسی مدارک" نشان داده می شود و در صورت تایید شدن، با ارسال پیامک به راننده اطلاع رسانی خواهد شد.
+                </details>
+                    <details class="group py-4">
+                        <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+                            <span class="transition group-open:rotate-180">
+                                <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                    width="18" class="black">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </span>
+                            <span class="font-medium text-right">امکان کار کردن چند راننده با یک خودرو وجود دارد؟</span>
+                            
+                        </summary>
+                        <p class="mt-3 bg-gray-100 text-sm text-right leading-7 text-gray-800 group-open:animate-fadeIn">
+                            با هر شماره پلاک، 3 راننده امکان ثبت نام و شروع کار را دارند اما هر یک باید به صورت جداگانه مراحل ثبت نام را طی کنند.           
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\End of the FAQ\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+    
+
+
+
+
+<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\Footer \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+    <footer>
+        <div class="bg-black py-8 text-white max-md:hidden">
+            <div class="container px-4 mx-auto">
+                <div class="-mx-4 flex flex-row justify-between">
+                    <div class="w-full px-16 py-8 text-sm">
+                        <h3 class="">تپسی در شبکه‌های اجتماعی </h3>
+                        <!-- Icons -->
+                        <div class="flex flex-row justify-start max-md:justify-between items-center right-0 gap-2 mt-1">
+
+                            <!-- Telegram -->
+                            <a href="">
+                                <!-- <i class="ri-telegram-2-fill"></i> -->
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M2.14753 11.8099C7.3949 9.52374 10.894 8.01654 12.6447 7.28833C17.6435 5.20916 18.6822 4.84799 19.3592 4.83606C19.5081 4.83344 19.8411 4.87034 20.0567 5.04534C20.2388 5.1931 20.2889 5.39271 20.3129 5.5328C20.3369 5.6729 20.3667 5.99204 20.343 6.2414C20.0721 9.08763 18.9 15.9947 18.3037 19.1825C18.0514 20.5314 17.5546 20.9836 17.0736 21.0279C16.0283 21.1241 15.2345 20.3371 14.2221 19.6735C12.6379 18.635 11.7429 17.9885 10.2051 16.9751C8.42795 15.804 9.58001 15.1603 10.5928 14.1084C10.8579 13.8331 15.4635 9.64397 15.5526 9.26395C15.5637 9.21642 15.5741 9.03926 15.4688 8.94571C15.3636 8.85216 15.2083 8.88415 15.0962 8.9096C14.9373 8.94566 12.4064 10.6184 7.50365 13.928C6.78528 14.4212 6.13461 14.6616 5.55163 14.649C4.90893 14.6351 3.67265 14.2856 2.7536 13.9869C1.62635 13.6204 0.730432 13.4267 0.808447 12.8044C0.849081 12.4803 1.29544 12.1488 2.14753 11.8099Z"></path></svg>
+                            </a>
+
+                            
+                            <!-- LinkedIn -->
+                            <a href="">
+                                <!-- <i class="ri-linkedin-fill"></i> -->
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M6.94048 4.99993C6.94011 5.81424 6.44608 6.54702 5.69134 6.85273C4.9366 7.15845 4.07187 6.97605 3.5049 6.39155C2.93793 5.80704 2.78195 4.93715 3.1105 4.19207C3.43906 3.44699 4.18654 2.9755 5.00048 2.99993C6.08155 3.03238 6.94097 3.91837 6.94048 4.99993ZM7.00048 8.47993H3.00048V20.9999H7.00048V8.47993ZM13.3205 8.47993H9.34048V20.9999H13.2805V14.4299C13.2805 10.7699 18.0505 10.4299 18.0505 14.4299V20.9999H22.0005V13.0699C22.0005 6.89993 14.9405 7.12993 13.2805 10.1599L13.3205 8.47993Z"></path></svg>
+                            </a>
+
+                            
+                            <!-- Twitter -->
+                            <a href="">
+                                <!-- <i class="ri-twitter-x-line"></i> -->
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M22.2125 5.65605C21.4491 5.99375 20.6395 6.21555 19.8106 6.31411C20.6839 5.79132 21.3374 4.9689 21.6493 4.00005C20.8287 4.48761 19.9305 4.83077 18.9938 5.01461C18.2031 4.17106 17.098 3.69303 15.9418 3.69434C13.6326 3.69434 11.7597 5.56661 11.7597 7.87683C11.7597 8.20458 11.7973 8.52242 11.8676 8.82909C8.39047 8.65404 5.31007 6.99005 3.24678 4.45941C2.87529 5.09767 2.68005 5.82318 2.68104 6.56167C2.68104 8.01259 3.4196 9.29324 4.54149 10.043C3.87737 10.022 3.22788 9.84264 2.64718 9.51973C2.64654 9.5373 2.64654 9.55487 2.64654 9.57148C2.64654 11.5984 4.08819 13.2892 6.00199 13.6731C5.6428 13.7703 5.27232 13.8194 4.90022 13.8191C4.62997 13.8191 4.36771 13.7942 4.11279 13.7453C4.64531 15.4065 6.18886 16.6159 8.0196 16.6491C6.53813 17.8118 4.70869 18.4426 2.82543 18.4399C2.49212 18.4402 2.15909 18.4205 1.82812 18.3811C3.74004 19.6102 5.96552 20.2625 8.23842 20.2601C15.9316 20.2601 20.138 13.8875 20.138 8.36111C20.138 8.1803 20.1336 7.99886 20.1256 7.81997C20.9443 7.22845 21.651 6.49567 22.2125 5.65605Z"></path></svg>
+                            </a>
+                            
+                            <!-- Instagram -->
+                            <a href="">
+                                <!-- <i class="ri-instagram-line"></i> -->
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M12.001 9C10.3436 9 9.00098 10.3431 9.00098 12C9.00098 13.6573 10.3441 15 12.001 15C13.6583 15 15.001 13.6569 15.001 12C15.001 10.3427 13.6579 9 12.001 9ZM12.001 7C14.7614 7 17.001 9.2371 17.001 12C17.001 14.7605 14.7639 17 12.001 17C9.24051 17 7.00098 14.7629 7.00098 12C7.00098 9.23953 9.23808 7 12.001 7ZM18.501 6.74915C18.501 7.43926 17.9402 7.99917 17.251 7.99917C16.5609 7.99917 16.001 7.4384 16.001 6.74915C16.001 6.0599 16.5617 5.5 17.251 5.5C17.9393 5.49913 18.501 6.0599 18.501 6.74915ZM12.001 4C9.5265 4 9.12318 4.00655 7.97227 4.0578C7.18815 4.09461 6.66253 4.20007 6.17416 4.38967C5.74016 4.55799 5.42709 4.75898 5.09352 5.09255C4.75867 5.4274 4.55804 5.73963 4.3904 6.17383C4.20036 6.66332 4.09493 7.18811 4.05878 7.97115C4.00703 9.0752 4.00098 9.46105 4.00098 12C4.00098 14.4745 4.00753 14.8778 4.05877 16.0286C4.0956 16.8124 4.2012 17.3388 4.39034 17.826C4.5591 18.2606 4.7605 18.5744 5.09246 18.9064C5.42863 19.2421 5.74179 19.4434 6.17187 19.6094C6.66619 19.8005 7.19148 19.9061 7.97212 19.9422C9.07618 19.9939 9.46203 20 12.001 20C14.4755 20 14.8788 19.9934 16.0296 19.9422C16.8117 19.9055 17.3385 19.7996 17.827 19.6106C18.2604 19.4423 18.5752 19.2402 18.9074 18.9085C19.2436 18.5718 19.4445 18.2594 19.6107 17.8283C19.8013 17.3358 19.9071 16.8098 19.9432 16.0289C19.9949 14.9248 20.001 14.5389 20.001 12C20.001 9.52552 19.9944 9.12221 19.9432 7.97137C19.9064 7.18906 19.8005 6.66149 19.6113 6.17318C19.4434 5.74038 19.2417 5.42635 18.9084 5.09255C18.573 4.75715 18.2616 4.55693 17.8271 4.38942C17.338 4.19954 16.8124 4.09396 16.0298 4.05781C14.9258 4.00605 14.5399 4 12.001 4ZM12.001 2C14.7176 2 15.0568 2.01 16.1235 2.06C17.1876 2.10917 17.9135 2.2775 18.551 2.525C19.2101 2.77917 19.7668 3.1225 20.3226 3.67833C20.8776 4.23417 21.221 4.7925 21.476 5.45C21.7226 6.08667 21.891 6.81333 21.941 7.8775C21.9885 8.94417 22.001 9.28333 22.001 12C22.001 14.7167 21.991 15.0558 21.941 16.1225C21.8918 17.1867 21.7226 17.9125 21.476 18.55C21.2218 19.2092 20.8776 19.7658 20.3226 20.3217C19.7668 20.8767 19.2076 21.22 18.551 21.475C17.9135 21.7217 17.1876 21.89 16.1235 21.94C15.0568 21.9875 14.7176 22 12.001 22C9.28431 22 8.94514 21.99 7.87848 21.94C6.81431 21.8908 6.08931 21.7217 5.45098 21.475C4.79264 21.2208 4.23514 20.8767 3.67931 20.3217C3.12348 19.7658 2.78098 19.2067 2.52598 18.55C2.27848 17.9125 2.11098 17.1867 2.06098 16.1225C2.01348 15.0558 2.00098 14.7167 2.00098 12C2.00098 9.28333 2.01098 8.94417 2.06098 7.8775C2.11014 6.8125 2.27848 6.0875 2.52598 5.45C2.78014 4.79167 3.12348 4.23417 3.67931 3.67833C4.23514 3.1225 4.79348 2.78 5.45098 2.525C6.08848 2.2775 6.81348 2.11 7.87848 2.06C8.94514 2.0125 9.28431 2 12.001 2Z"></path></svg>
+                            </a>
+
+                                        
+                            <!-- FaceBook -->
+                            <a href="">
+                                <!-- <i class="ri-facebook-fill"></i> -->
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="rgba(173,184,194,1)"><path d="M14 13.5H16.5L17.5 9.5H14V7.5C14 6.47062 14 5.5 16 5.5H17.5V2.1401C17.1743 2.09685 15.943 2 14.6429 2C11.9284 2 10 3.65686 10 6.69971V9.5H7V13.5H10V22H14V13.5Z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="px-4 my-4 w-full xl:w-1/5 text-right">
+                        <a href="/" class="block w-56 mb-10 right-0 top-0 justify-items-end">
+                            <img src="assests3/tapsi-fa-white-logo.svg" alt="">
+                        </a>
+                        <p class="text-right text-sm">
+                        تمام حقوق مادی و معنوی این وبسایت متعلق به تپسی است.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="https://unpkg.com/flowbite@1.4.1/dist/flowbite.js"></script>
+    <script src="main.js"></script>
+    <script src="driver.js"></script>
+</body>
+</html>
